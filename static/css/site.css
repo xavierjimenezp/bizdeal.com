@@ -1,0 +1,21 @@
+:root {
+  --dark-walnut: #582f0e;
+  --saddle-brown: #7f4f24;
+  --toffee-brown: #936639;
+  --camel: #a68a64;
+  --khaki-beige: #b6ad90;
+  --dry-sage: #c2c5aa;
+  --dry-sage-2: #a4ac86;
+  --dusty-olive: #656d4a;
+  --ebony: #414833;
+  --charcoal-brown: #333d29;
+
+  --parchment: #f5f2e6;
+  --paper: #fffdf7;
+  --paper-warm: #ede9da;
+  --ink-soft: #4e563f;
+
+  --font-title: "Montserrat", sans-serif;
+  --font-subtitle: "Lora", serif;
+  --font-body: "Hind Madurai", sans-serif;
+}

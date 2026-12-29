@@ -1,0 +1,464 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Woodland Sprout Merchant</title>
+  <desc>Stylized vector illustration of a shy forest sprout merchant with a broad leaf hat, fern fiddlehead crest, bark tunic, merchant sash, and politely clasped hands.</desc>
+
+  <defs>
+    <style>
+      .ink {
+        stroke: #241811;
+        stroke-width: 5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-thin {
+        stroke: #241811;
+        stroke-width: 3.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .vein {
+        fill: none;
+        stroke: #89CC58;
+        stroke-width: 3.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .vein-dark {
+        fill: none;
+        stroke: #2F5E34;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+
+    <!-- Clip paths for crisp flat cel-shading -->
+    <clipPath id="body-clip">
+      <path d="M 300 250
+               C 230 252, 180 304, 168 380
+               C 162 418, 166 456, 182 486
+               C 192 476, 198 468, 204 460
+               C 214 498, 244 524, 298 526
+               C 356 528, 394 498, 404 460
+               C 410 470, 418 478, 426 486
+               C 440 454, 440 408, 428 366
+               C 412 298, 366 252, 300 250 Z"/>
+    </clipPath>
+
+    <clipPath id="collar-clip">
+      <path d="M 262 202
+               L 338 202
+               C 346 224, 352 246, 354 264
+               C 322 276, 278 276, 246 264
+               C 248 246, 254 224, 262 202 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ==================== 1. GROUND MOSS & LEAFY BASE ==================== -->
+  <g id="ground-base">
+    <!-- Soft ground shadow -->
+    <ellipse cx="300" cy="656" rx="184" ry="28" fill="#241811" opacity="0.14"/>
+
+    <!-- Radiating forest ground leaves (behind cushion) -->
+    <path class="ink" fill="#2F5E34"
+          d="M 218 634 C 166 616, 126 622, 108 642 C 144 656, 188 656, 226 648 Z"/>
+    <path class="ink" fill="#2F5E34"
+          d="M 384 634 C 436 616, 474 622, 492 642 C 456 656, 412 656, 374 648 Z"/>
+
+    <!-- Central mossy mound -->
+    <path class="ink" fill="#569E45"
+          d="M 158 650
+             C 162 620, 220 608, 300 608
+             C 380 608, 438 620, 442 650
+             C 406 672, 194 672, 158 650 Z"/>
+    <!-- Mound underside cel-shadow -->
+    <path fill="#2F5E34"
+          d="M 164 648
+             C 206 664, 394 664, 436 648
+             C 428 664, 370 670, 300 670
+             C 230 670, 172 664, 164 648 Z"/>
+    <!-- Subtle moss top highlight -->
+    <path fill="none" stroke="#89CC58" stroke-width="4.5" stroke-linecap="round"
+          d="M 232 622 C 262 616, 302 616, 336 620"/>
+
+    <!-- Small tucked clover sprigs on sides -->
+    <g transform="translate(166, 646)">
+      <path class="ink-thin" fill="#89CC58"
+            d="M 0 4 C -16 -10, -28 6, -12 14 C -16 26, 6 24, 6 10 C 18 14, 22 -4, 4 -4 Z"/>
+    </g>
+    <g transform="translate(432, 646)">
+      <path class="ink-thin" fill="#89CC58"
+            d="M 0 4 C -14 -8, 6 -16, 10 -2 C 24 -4, 24 14, 8 12 C 10 24, -10 20, -4 8 Z"/>
+    </g>
+  </g>
+
+  <!-- ==================== 2. LEGS & ROOT FEET (CONSISTENT 3/4 STANCE) ==================== -->
+  <g id="legs">
+    <!-- Left leg + foot (viewer's left, knee bends gently left) -->
+    <path class="ink" fill="#5B5427"
+          d="M 236 500
+             C 228 534, 212 558, 220 580
+             C 228 598, 242 610, 244 622
+             C 222 622, 198 628, 194 638
+             C 190 646, 208 650, 224 646
+             C 220 656, 240 658, 254 648
+             C 266 654, 290 650, 288 636
+             C 286 626, 276 620, 272 616
+             C 272 598, 260 584, 250 570
+             C 242 558, 256 534, 266 504 Z"/>
+    <!-- Left leg lighter front rim -->
+    <path fill="#7C7338"
+          d="M 240 508
+             C 234 538, 218 560, 225 578
+             C 232 594, 246 608, 248 624
+             C 226 624, 204 630, 200 637
+             C 214 644, 256 644, 282 634
+             C 276 624, 268 620, 266 612
+             C 264 596, 252 584, 244 570
+             C 236 556, 248 534, 254 508 Z"/>
+
+    <!-- Right leg + foot (viewer's right, matching gentle forward 3/4 knee bend) -->
+    <path class="ink" fill="#7C7338"
+          d="M 340 504
+             C 340 536, 326 560, 334 584
+             C 340 600, 344 614, 342 624
+             C 328 630, 322 644, 334 652
+             C 346 658, 360 652, 366 646
+             C 374 658, 398 660, 404 648
+             C 410 638, 394 628, 380 624
+             C 374 610, 370 594, 366 576
+             C 362 556, 374 532, 374 498 Z"/>
+    <!-- Right leg cel-shadow on back edge & foot underside -->
+    <path fill="#5B5427"
+          d="M 358 504
+             C 358 534, 348 556, 352 578
+             C 356 596, 362 612, 368 626
+             C 382 630, 398 638, 398 646
+             C 394 654, 374 652, 366 642
+             C 358 648, 344 652, 332 646
+             C 338 656, 358 656, 366 646
+             C 374 658, 398 658, 402 648
+             C 406 638, 392 630, 378 624
+             C 372 610, 368 594, 364 576
+             C 360 556, 372 532, 372 502 Z"/>
+    <!-- Subtle toe crease strokes -->
+    <path class="ink-thin" fill="none" d="M 224 644 C 232 638, 240 636, 248 636"/>
+    <path class="ink-thin" fill="none" d="M 366 644 C 368 636, 372 632, 378 630"/>
+  </g>
+
+  <!-- ==================== 3. BACK-OF-CLOAK ARM ROOTS ==================== -->
+  <!-- Arms are drawn in front of the belly in layer 9, with bark shoulder flaps overlapping their top joints cleanly. -->
+
+  <!-- ==================== 4. BROAD SCALLOPED LEAF HAT ==================== -->
+  <g id="leaf-hat">
+    <!-- Underside of wide scalloped umbrella leaf (subtle organic asymmetry) -->
+    <path class="ink" fill="#2F5E34"
+          d="M 94 196
+             C 122 232, 198 242, 300 242
+             C 402 242, 480 230, 508 192
+             C 474 182, 436 194, 414 180
+             C 384 164, 344 176, 300 174
+             C 256 176, 214 164, 186 180
+             C 164 194, 128 184, 94 196 Z"/>
+
+    <!-- Top surface of broad leaf hat (with clean cut-in notch on left edge) -->
+    <path class="ink" fill="#569E45"
+          d="M 94 196
+             C 110 184, 126 180, 140 178
+             L 152 186
+             L 148 175
+             C 162 174, 172 170, 184 162
+             C 208 148, 242 154, 268 166
+             C 288 174, 314 174, 334 166
+             C 362 152, 400 148, 424 164
+             C 452 182, 484 172, 508 192
+             C 476 202, 444 196, 416 206
+             C 378 218, 342 212, 300 212
+             C 258 212, 222 218, 184 206
+             C 154 196, 124 202, 94 196 Z"/>
+
+    <!-- Crisp leaf veins -->
+    <path class="vein" d="M 294 190 C 242 184, 198 182, 160 190"/>
+    <path class="vein" d="M 306 190 C 358 184, 404 180, 444 188"/>
+    <path class="vein" d="M 262 184 C 242 172, 224 166, 208 166"/>
+    <path class="vein" d="M 338 184 C 358 172, 378 166, 396 164"/>
+  </g>
+
+  <!-- ==================== 5. TOP SPROUT & CLEAN FERN FIDDLEHEAD ==================== -->
+  <g id="top-sprout">
+    <!-- Central short stem -->
+    <path class="ink" fill="#2F5E34"
+          d="M 292 192 C 292 160, 294 140, 302 124 L 312 128 C 306 144, 306 162, 308 192 Z"/>
+
+    <!-- Clean curled fern fiddlehead on the right (bold silhouette + crisp single inner swirl) -->
+    <path class="ink" fill="#569E45"
+          d="M 306 174
+             C 316 144, 344 116, 368 122
+             C 386 127, 392 148, 380 162
+             C 368 174, 346 172, 336 164
+             C 324 166, 316 174, 310 186 Z"/>
+    <!-- Highlight crescent on fiddlehead bulb -->
+    <path fill="#89CC58"
+          d="M 350 126 C 366 122, 382 132, 380 148 C 374 134, 362 130, 348 134 Z"/>
+    <!-- Clean single inner spiral stroke -->
+    <path class="ink-thin" fill="none"
+          d="M 336 162
+             C 332 144, 348 130, 364 134
+             C 376 137, 378 152, 368 158
+             C 358 162, 350 154, 354 146
+             C 357 142, 363 144, 362 149"/>
+
+    <!-- Small bright leaflet below fiddlehead -->
+    <path class="ink-thin" fill="#89CC58"
+          d="M 310 176 C 328 168, 346 174, 344 186 C 330 192, 316 188, 310 176 Z"/>
+
+    <!-- Left rounded sprout leaf -->
+    <path class="ink" fill="#569E45"
+          d="M 294 156
+             C 256 152, 224 130, 226 104
+             C 254 94, 286 110, 296 144 Z"/>
+    <path fill="#89CC58"
+          d="M 232 108 C 254 100, 278 112, 289 138 C 264 130, 244 120, 232 108 Z"/>
+    <path class="vein-dark" d="M 292 148 C 272 132, 254 120, 238 112"/>
+
+    <!-- Upper tall sprout leaf -->
+    <path class="ink" fill="#89CC58"
+          d="M 300 134
+             C 278 106, 284 70, 308 56
+             C 334 70, 342 102, 310 134 Z"/>
+    <!-- Right-half shade on top leaf -->
+    <path fill="#569E45"
+          d="M 308 60 C 330 72, 336 100, 308 130 C 312 104, 312 80, 308 60 Z"/>
+    <path class="vein-dark" d="M 305 128 C 306 104, 308 82, 308 66"/>
+  </g>
+
+  <!-- ==================== 6. ACORN-BARK BODY & MERCHANT SASH ==================== -->
+  <g id="body">
+    <!-- Main body silhouette (bark tunic / acorn shell with shoulder scallops covering arm joints) -->
+    <path class="ink" fill="#5B3E2A"
+          d="M 300 250
+             C 230 252, 180 304, 168 380
+             C 162 418, 166 456, 182 486
+             C 192 476, 198 468, 204 460
+             C 214 498, 244 524, 298 526
+             C 356 528, 394 498, 404 460
+             C 410 470, 418 478, 426 486
+             C 440 454, 440 408, 428 366
+             C 412 298, 366 252, 300 250 Z"/>
+
+    <!-- Cel-shading & sash clipped cleanly inside body -->
+    <g clip-path="url(#body-clip)">
+      <!-- Right & lower deep bark shadow -->
+      <path fill="#422B1C"
+            d="M 326 248
+               C 382 284, 400 364, 384 434
+               C 370 490, 314 510, 212 504
+               L 212 540 L 452 540 L 452 248 Z"/>
+
+      <!-- Soft shadow under hat collar -->
+      <ellipse cx="300" cy="264" rx="74" ry="22" fill="#422B1C"/>
+
+      <!-- Subtle curved wood-bark grooves -->
+      <path fill="none" stroke="#422B1C" stroke-width="4" stroke-linecap="round"
+            d="M 214 322 C 202 358, 198 398, 204 436"/>
+      <path fill="none" stroke="#422B1C" stroke-width="4" stroke-linecap="round"
+            d="M 378 308 C 392 346, 398 386, 394 426"/>
+      <path fill="none" stroke="#422B1C" stroke-width="3.5" stroke-linecap="round"
+            d="M 336 442 C 338 466, 334 490, 322 508"/>
+
+      <!-- Woven merchant sash wrapping seamlessly edge-to-edge across lower belly -->
+      <path class="ink-thin" fill="#C96136"
+            d="M 160 432 C 234 474, 348 474, 446 426 L 446 444 C 350 492, 234 492, 160 450 Z"/>
+      <path fill="none" stroke="#EBB038" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"
+            d="M 164 441 C 236 482, 348 482, 442 435"/>
+    </g>
+
+    <!-- Re-stroke body outline cleanly over clip edge -->
+    <path class="ink" fill="none"
+          d="M 300 250
+             C 230 252, 180 304, 168 380
+             C 162 418, 166 456, 182 486
+             C 192 476, 198 468, 204 460
+             C 214 498, 244 524, 298 526
+             C 356 528, 394 498, 404 460
+             C 410 470, 418 478, 426 486
+             C 440 454, 440 408, 428 366
+             C 412 298, 366 252, 300 250 Z"/>
+
+    <!-- Small merchant coin pouch tucked cleanly at right hip (clear of arm!) -->
+    <g id="coin-pouch" transform="translate(362, 456) rotate(-14)">
+      <path class="ink-thin" fill="#EBB038"
+            d="M -5 0 L 7 0 L 12 -9 L -10 -9 Z"/>
+      <path class="ink-thin" fill="#C96136"
+            d="M -7 2 C -19 12, -19 36, 1 40 C 20 36, 20 12, 9 2 Z"/>
+      <path fill="#241811" opacity="0.2"
+            d="M 2 4 C 12 12, 12 34, 1 38 C 16 34, 18 12, 9 4 Z"/>
+      <path class="ink-thin" fill="none" d="M -8 4 C -1 7, 5 7, 10 4"/>
+    </g>
+  </g>
+
+  <!-- ==================== 7. WOVEN STEM COLLAR & ACORN CUP ==================== -->
+  <g id="hat-collar">
+    <!-- Truncated cone woven collar -->
+    <path class="ink" fill="#C96136"
+          d="M 262 202
+             L 338 202
+             C 346 224, 352 246, 354 264
+             C 322 276, 278 276, 246 264
+             C 248 246, 254 224, 262 202 Z"/>
+
+    <!-- Woven ochre twine bands clipped to collar -->
+    <g clip-path="url(#collar-clip)">
+      <path fill="#EBB038" d="M 244 212 C 282 220, 318 220, 356 212 L 356 222 C 318 230, 282 230, 244 222 Z"/>
+      <path fill="#EBB038" d="M 242 234 C 282 242, 318 242, 358 234 L 358 244 C 318 252, 282 252, 242 244 Z"/>
+      <path class="ink-thin" fill="none" d="M 246 222 C 282 230, 318 230, 354 222"/>
+      <path class="ink-thin" fill="none" d="M 244 244 C 282 252, 318 252, 356 244"/>
+      <!-- Right-side cel-shade on collar -->
+      <path fill="#241811" opacity="0.22" d="M 316 198 L 360 198 L 360 278 L 324 278 Z"/>
+    </g>
+
+    <!-- Re-stroke collar outline -->
+    <path class="ink" fill="none"
+          d="M 262 202
+             L 338 202
+             C 346 224, 352 246, 354 264
+             C 322 276, 278 276, 246 264
+             C 248 246, 254 224, 262 202 Z"/>
+
+    <!-- Scalloped mossy acorn-cap trim at base of stem -->
+    <path class="ink-thin" fill="#569E45"
+          d="M 242 260
+             C 250 274, 266 274, 274 266
+             C 284 278, 316 278, 326 266
+             C 334 274, 350 274, 358 260
+             C 326 268, 274 268, 242 260 Z"/>
+
+    <!-- Wooden merchant toggle bead pinned on collar -->
+    <circle class="ink-thin" cx="328" cy="238" r="8" fill="#EBB038"/>
+    <circle cx="326" cy="236" r="2.5" fill="#FFF2B2"/>
+  </g>
+
+  <!-- ==================== 8. EXPRESSIVE FACE (EYES & WOODEN WHISTLE SNOUT) ==================== -->
+  <g id="face">
+    <!-- Left eye (viewer's left) - bashful upward-tilted brow -->
+    <g id="eye-left">
+      <path fill="#241811"
+            d="M 226 336 C 234 316, 256 304, 270 310 C 272 330, 248 346, 226 336 Z"/>
+      <path fill="#EBB038"
+            d="M 232 333 C 238 319, 255 310, 265 315 C 266 328, 248 340, 232 333 Z"/>
+      <circle cx="249" cy="325" r="5.5" fill="#241811"/>
+      <circle cx="253" cy="321" r="2.6" fill="#FFF2B2"/>
+      <!-- Earnest shy bark brow -->
+      <path class="ink-thin" fill="none"
+            d="M 220 330 C 234 314, 252 302, 272 303"/>
+    </g>
+
+    <!-- Right eye (viewer's right) -->
+    <g id="eye-right">
+      <path fill="#241811"
+            d="M 304 310 C 318 304, 342 316, 350 336 C 328 346, 302 330, 304 310 Z"/>
+      <path fill="#EBB038"
+            d="M 309 315 C 319 310, 337 319, 344 333 C 328 340, 308 328, 309 315 Z"/>
+      <circle cx="323" cy="325" r="5.5" fill="#241811"/>
+      <circle cx="327" cy="321" r="2.6" fill="#FFF2B2"/>
+      <!-- Earnest shy bark brow -->
+      <path class="ink-thin" fill="none"
+            d="M 302 303 C 322 302, 340 314, 354 330"/>
+    </g>
+
+    <!-- Modified Wooden Bud / Whistle Snout -->
+    <g id="snout">
+      <!-- Subtle soft shadow cast by snout onto face -->
+      <ellipse cx="264" cy="404" rx="44" ry="36" transform="rotate(20 264 404)" fill="#422B1C" opacity="0.65"/>
+
+      <!-- Short tapered olive-wood snout base -->
+      <path class="ink" fill="#7C7338"
+            d="M 258 344
+               C 284 336, 308 354, 302 384
+               L 276 418
+               L 216 378
+               Z"/>
+      <!-- Underside shadow on snout bridge -->
+      <path fill="#5B5427"
+            d="M 278 368 L 300 378 L 276 416 L 250 398 Z"/>
+
+      <!-- Softly flared oval terracotta rim -->
+      <ellipse class="ink" cx="246" cy="396" rx="37" ry="43" transform="rotate(24 246 396)" fill="#C96136"/>
+      <!-- Warm highlight arc on top rim -->
+      <path fill="none" stroke="#EBB038" stroke-width="4" stroke-linecap="round"
+            d="M 232 362 C 248 356, 266 364, 274 378"/>
+      <!-- Deep hollow interior -->
+      <ellipse cx="244" cy="398" rx="22" ry="28" transform="rotate(24 244 398)" fill="#241811"/>
+      <!-- Subtle inner rim depth -->
+      <path fill="none" stroke="#422B1C" stroke-width="4" stroke-linecap="round"
+            d="M 228 415 C 238 423, 254 421, 262 409"/>
+    </g>
+  </g>
+
+  <!-- ==================== 9. ARMS, BARK SHOULDER FLAPS & CLASPED HANDS ==================== -->
+  <g id="hands-front">
+    <!-- Left arm crossing naturally in front of lower belly -->
+    <path class="ink" fill="#7C7338"
+          d="M 184 438
+             C 168 466, 152 488, 148 504
+             C 146 516, 156 526, 174 526
+             C 202 526, 232 522, 256 520
+             L 256 498
+             C 232 500, 206 502, 180 500
+             C 186 484, 198 466, 206 448 Z"/>
+    <path fill="#5B5427"
+          d="M 152 512 C 156 522, 174 524, 254 518 L 254 510 C 194 514, 166 514, 152 512 Z"/>
+
+    <!-- Right arm crossing naturally in front of lower belly -->
+    <path class="ink" fill="#7C7338"
+          d="M 412 444
+             C 430 470, 446 496, 448 512
+             C 450 526, 438 534, 418 534
+             C 386 534, 344 530, 314 526
+             L 316 504
+             C 346 508, 384 510, 416 508
+             C 412 490, 402 472, 394 454 Z"/>
+    <path fill="#5B5427"
+          d="M 444 518 C 440 530, 424 532, 316 524 L 316 516 C 380 522, 422 522, 444 518 Z"/>
+
+    <!-- Scalloped bark cloak shoulder flaps overlapping arm roots cleanly -->
+    <path fill="#5B3E2A"
+          d="M 167 424 C 165 446, 171 468, 182 486 C 192 476, 198 468, 204 460 C 208 448, 208 436, 206 424 Z"/>
+    <path class="ink" fill="none"
+          d="M 167 434 C 168 454, 173 471, 182 486 C 192 476, 198 468, 204 460"/>
+
+    <path fill="#422B1C"
+          d="M 434 424 C 436 446, 433 468, 426 486 C 418 478, 410 470, 404 460 C 397 448, 396 436, 398 424 Z"/>
+    <path class="ink" fill="none"
+          d="M 434 434 C 434 452, 431 469, 426 486 C 418 478, 410 470, 404 460"/>
+
+    <!-- Tiny leafy wrist cuffs -->
+    <path class="ink-thin" fill="#569E45"
+          d="M 240 494 C 232 496, 232 524, 240 526 L 252 522 L 248 509 L 252 496 Z"/>
+    <path class="ink-thin" fill="#569E45"
+          d="M 332 500 C 340 502, 340 530, 332 532 L 320 528 L 324 515 L 320 502 Z"/>
+
+    <!-- Clasped hands in front of belly -->
+    <g id="clasped-hands">
+      <!-- Back hand (left hand tucked inside) -->
+      <path class="ink" fill="#5B5427"
+            d="M 246 496
+               C 254 474, 286 470, 304 484
+               C 316 494, 316 526, 294 536
+               C 272 544, 246 534, 246 516 Z"/>
+      <!-- Front overlapping hand (right hand cupping politely) -->
+      <path class="ink" fill="#7C7338"
+            d="M 326 502
+               C 320 484, 296 478, 276 488
+               C 262 496, 260 518, 274 530
+               C 288 542, 316 540, 326 524 Z"/>
+      <!-- Interlocked knuckle curves -->
+      <path class="ink-thin" fill="none" d="M 274 498 C 284 494, 296 496, 304 502"/>
+      <path class="ink-thin" fill="none" d="M 270 510 C 282 506, 296 508, 306 514"/>
+      <path class="ink-thin" fill="none" d="M 274 522 C 286 520, 298 522, 306 526"/>
+      <!-- Soft thumb top highlight -->
+      <path fill="#89CC58" opacity="0.25"
+            d="M 282 486 C 296 482, 312 488, 316 498 C 306 492, 292 490, 282 486 Z"/>
+    </g>
+  </g>
+</svg>
